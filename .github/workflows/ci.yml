@@ -1,5 +1,5 @@
 # Verificacao a cada PR: lint sem avisos, testes e build de producao.
-# O deploy fica na Vercel; este job so impede merge de codigo quebrado.
+# O deploy fica no Cloudflare Pages; este job so impede merge de codigo quebrado.
 name: CI
 
 on:
